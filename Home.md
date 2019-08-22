@@ -1,12 +1,13 @@
 game: space invaders 
 
 
-how to play
-you start at the bottom of the page and you have four blockades and space ships shooting at you and you get four lives 
-you will play using the arrow keys to shoot and dodge.will be 5-10 ships space key will be shoot 
-you will have 3 lives and gain 1 life per level.
-the enemies ships have a set speed at the start and will gain speed for each level completed 
-there will be no break in-between levels will instantly start after each level completed 
+How To Play:
+
+-  you start at the bottom of the page and you have four blockades and space ships shooting at you and you get four lives 
+- you will play using the arrow keys to shoot and dodge.will be 5-10 ships space key will be shoot 
+- you will have 3 lives and gain 1 life per level.
+- the enemies ships have a set speed at the start and will gain speed for each level completed 
+- there will be no break in-between levels will instantly start after each level completed 
 if won 
 
 how to win
